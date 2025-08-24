@@ -1,0 +1,17 @@
+# Node modules
+node_modules/
+
+# 빌드 결과물
+dist/
+
+# 환경변수
+.env.local
+
+# 로그 파일
+*.log
+
+# macOS
+.DS_Store
+
+# VSCode
+.vscode/
